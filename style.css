@@ -1,17 +1,17 @@
-/* =========================================================
-   GR20 BLOG — STYLE COMMUN
+﻿/* =========================================================
+   GR20 BLOG â€” STYLE COMMUN
    Inspiration : Geocities 1998-2003, palette Corse
    ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Press+Start+2P&family=VT323&display=swap');
 
 /* ---------- RESET LIGHT ---------- */
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 
-/* ---------- FOND ÉTOILÉ ANIMÉ ---------- */
+/* ---------- FOND Ã‰TOILÃ‰ ANIMÃ‰ ---------- */
 body {
-  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
   font-size: 14px;
   color: #FFD700;
   background-color: #000000;
@@ -26,7 +26,7 @@ body {
   background-size: 400px 200px;
   background-repeat: repeat;
   animation: starscroll 90s linear infinite;
-  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><text y='24' font-size='24'>🥾</text></svg>") 4 4, auto;
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><text y='24' font-size='24'>ðŸ¥¾</text></svg>") 4 4, auto;
 }
 
 @keyframes starscroll {
@@ -34,7 +34,7 @@ body {
   to   { background-position: 400px 200px; }
 }
 
-/* ---------- LAYOUT 800px CENTRÉ ---------- */
+/* ---------- LAYOUT 800px CENTRÃ‰ ---------- */
 .page {
   width: 800px;
   margin: 0 auto;
@@ -129,7 +129,7 @@ body {
   padding: 8px 14px;
   background: linear-gradient(180deg, #FFD700 0%, #B8860B 100%);
   color: #8B0000;
-  font-family: "Comic Sans MS", cursive;
+  font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
   font-weight: bold;
   font-size: 14px;
   text-decoration: none;
@@ -360,7 +360,7 @@ body {
   padding: 4px 8px;
   border: 2px outset #FFFAF0;
   text-decoration: none;
-  font-family: "Comic Sans MS", cursive;
+  font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
   font-size: 12px;
 }
 
@@ -383,7 +383,7 @@ body {
   background: #FFFF00;
   color: #C41E3A;
   padding: 6px 10px;
-  font-family: "Comic Sans MS", cursive;
+  font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
   font-weight: bold;
   display: inline-block;
   margin-top: 10px;
@@ -439,7 +439,7 @@ body {
 .gr20-table tr:nth-child(even) td { background: #FFF8DC; }
 .gr20-table tr:hover td { background: #FFD700; }
 
-/* ---------- TROMBI ÉQUIPE ---------- */
+/* ---------- TROMBI Ã‰QUIPE ---------- */
 .trombi {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -496,7 +496,7 @@ body {
   font-size: 11px;
 }
 
-/* ---------- LE GENOU — STYLE PSEUDO-MEDICAL ---------- */
+/* ---------- LE GENOU â€” STYLE PSEUDO-MEDICAL ---------- */
 .medical {
   background: #FFFAF0;
   color: #1a1a1a;
@@ -579,13 +579,13 @@ body {
       #eee 8px, #eee 16px);
   display: flex; align-items: center; justify-content: center;
   color: #888;
-  font-family: "Comic Sans MS", cursive;
+  font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
   font-size: 14px;
   border: 1px solid #999;
 }
 
 .photo-frame .legende {
-  font-family: "Comic Sans MS", cursive;
+  font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
   font-size: 12px;
   color: #6B0000;
   margin-top: 8px;
@@ -737,7 +737,7 @@ hr.fancy {
 
 /* ============= EX-INLINE DE le-genou.html ============= */
 
-  /* Override : la section pseudo-médicale doit casser radicalement avec le reste — c'est le gag */
+  /* Override : la section pseudo-mÃ©dicale doit casser radicalement avec le reste â€” c'est le gag */
   .medical-wrap {
     background: #FFFAF0;
     color: #1a1a1a;
@@ -871,7 +871,7 @@ hr.fancy {
     text-align: left;
   }
 
-  /* Encadré clinique */
+  /* EncadrÃ© clinique */
   .clinical-box {
     background: #FFF3CD;
     border: 1px solid #C41E3A;
@@ -964,7 +964,7 @@ hr.fancy {
     text-align: center;
     padding: 14px;
     margin-top: 30px;
-    font-family: "Comic Sans MS", cursive;
+    font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
     font-size: 16px;
     border: 4px ridge #FFD700;
     text-shadow: 2px 2px 0 #000;
@@ -998,7 +998,7 @@ hr.fancy {
     color: #6B0000;
     padding: 14px;
     text-align: center;
-    font-family: "Comic Sans MS", cursive;
+    font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
     font-size: 14px;
     border: 4px ridge #C41E3A;
     margin-bottom: 14px;
@@ -1085,7 +1085,7 @@ hr.fancy {
   }
   .spotify-placeholder small {
     display: block;
-    font-family: "Comic Sans MS", cursive;
+    font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
     font-size: 13px;
     letter-spacing: 0;
     margin-top: 12px;
@@ -1100,7 +1100,7 @@ hr.fancy {
     color: #000;
     padding: 14px;
     border: 4px ridge #000;
-    font-family: "Comic Sans MS", cursive;
+    font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
     text-align: center;
     margin: 14px 0;
   }
@@ -1150,7 +1150,7 @@ hr.fancy {
     padding: 14px 18px;
     border: 3px ridge #C41E3A;
     margin: 14px 0;
-    font-family: "Comic Sans MS", cursive;
+    font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", "Marker Felt", cursive;
   }
   .vibe-block h4 {
     background: #C41E3A;
